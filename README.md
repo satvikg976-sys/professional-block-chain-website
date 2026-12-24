@@ -1,8 +1,8 @@
-# 🚀 Satvik Solutions – Blockchain & Web3 Business Website
+# 🚀 Block Chain – Blockchain & Web3 Business Website
 
 ## 📌 Project Overview
 
-Satvik Solutions is a modern and responsive business website developed using HTML, CSS, and JavaScript. The website represents a Blockchain and Web3 technology company that provides blockchain development services, smart contract solutions, Web3 applications, decentralized application (DApp) development, enterprise blockchain solutions, and professional blockchain training.
+Block Chain is a modern and responsive business website developed using HTML, CSS, and JavaScript. The website represents a Blockchain and Web3 technology company that provides blockchain development services, smart contract solutions, Web3 applications, decentralized application (DApp) development, enterprise blockchain solutions, and professional blockchain training.
 
 The website is designed with a professional dark theme, smooth animations, responsive layouts, interactive UI elements, and modern design principles to provide an excellent user experience.
 
@@ -222,7 +222,7 @@ JAIN (Deemed-to-be University), Bangalore
 
 # 📧 Contact
 
-**Email:** info@satviksolutions.com
+**Email:** info@Block Chain.co
 
 **Phone:** +91 9876543210
 
@@ -238,6 +238,6 @@ This project is created for educational and portfolio purposes. Feel free to use
 
 ## ⭐ Thank You
 
-Thank you for visiting the Satvik Solutions project.
+Thank you for visiting the Block Chain project.
 
 If you like this project, feel free to ⭐ the repository and share your feedback.
